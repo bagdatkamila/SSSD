@@ -1,0 +1,7 @@
+{
+  "db": {
+    "user": "user",
+    "password": "<SET_IN_ENV>"
+  },
+  "thirdPartyToken": "<SET_IN_ENV>"
+}
